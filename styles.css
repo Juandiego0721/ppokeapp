@@ -1,0 +1,49 @@
+body {
+  background: linear-gradient(135deg, #f5d020 0%, #f53803 100%);
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container {
+  background: rgba(255,255,255,0.95);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  padding: 40px 30px;
+  text-align: center;
+}
+.card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+  padding: 24px 16px;
+  margin-bottom: 24px;
+  display: inline-block;
+  min-width: 220px;
+}
+#pokemon-img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  margin-bottom: 12px;
+}
+#pokemon-name {
+  font-size: 1.5em;
+  color: #f53803;
+  margin: 0;
+}
+#generate-btn {
+  background: linear-gradient(90deg, #f5d020 0%, #f53803 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 32px;
+  font-size: 1.1em;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+#generate-btn:hover {
+  background: linear-gradient(90deg, #f53803 0%, #f5d020 100%);
+}
